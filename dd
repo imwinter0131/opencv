@@ -1,0 +1,28 @@
+mkdir workspaces
+cd workspaces/
+uv init opencv
+ls
+cd opencv/
+ls -al
+rm -rf opencv/
+uv init --python 3.13 opencv
+cd opencv/
+cat .python-version
+cat main.py
+uv run main.py
+uv run
+cat.python-version
+source .venv/
+cd ..
+rm -rf opencv/
+
+
+mkdir opencv
+cd opencv/
+uv venv --python 3.13
+source .venv/bin/activate
+deactivate
+source .venv/bin/activate
+uv add numpy
+uv init .
+uv add numpy
